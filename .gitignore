@@ -1,0 +1,12 @@
+# Ignore Windows system files
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Ignore temporary Linux files
+*.swp
+*~
+.DS_Store
+
+# Ignore sensitive log files (optional)
+*.log
